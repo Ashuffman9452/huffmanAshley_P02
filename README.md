@@ -1,5 +1,5 @@
 # Maya-Utility-tool
-Repository link: https://github.com/Ashuffman9452/Maya-Utility-tool 
+[Repository link](https://github.com/Ashuffman9452/huffmanAshley_P02)
 
 ### NOTE!!!!
  I am very mortified to say that Github had not been tracking my project.

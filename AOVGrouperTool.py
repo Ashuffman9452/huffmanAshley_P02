@@ -54,6 +54,8 @@ class RenderLayerGroupTool(QtWidgets.QDialog):
         layout.addWidget(self.tree)
 
         #TODO: Refresh Button to prevent needing to rerun code if a group is added or removed from the scene.
+        self.refresh_btn = QtWidgets.QPushButton("Refresh Hierarchy")
+        layout.addWidget(self.refresh_btn)
 
         # Layer Name Input
         form_layout = QtWidgets.QHBoxLayout()

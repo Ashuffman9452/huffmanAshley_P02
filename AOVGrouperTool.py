@@ -139,7 +139,7 @@ class RenderLayerGroupTool(QtWidgets.QDialog):
 try:
     group_tool_ui.close()
     group_tool_ui.deleteLater()
-except ():
+except (NameError):
     pass
 
 ## TODO: Create a command to easily run in the maya script editor to run the tool without needing to copy/paste the module each time.

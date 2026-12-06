@@ -24,7 +24,9 @@ def is_group(node):
     if cmds.nodeType(node) != "transform":
         return False
     
-    ##TODO: Ignore default scene cameras to prevent bugs
+    camera_name = node.split("|")[-1]
+    if camera_name in ["persp", "top", "front", "side"]:
+        return False
 
     shapes = cmds.listRelatives(node, shapes=True, fullPath=True)
     return not bool(shapes)

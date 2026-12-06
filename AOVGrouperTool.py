@@ -136,6 +136,11 @@ class RenderLayerGroupTool(QtWidgets.QDialog):
 
 
 ## TODO: Close existing instance if re-running the script
+try:
+    group_tool_ui.close()
+    group_tool_ui.deleteLater()
+except ():
+    pass
 
 ## TODO: Create a command to easily run in the maya script editor to run the tool without needing to copy/paste the module each time.
 

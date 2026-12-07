@@ -1,6 +1,4 @@
 import importlib
-
-# TODO: Nest into a folder to extract to maya scripts and allow the reload to work properly.
 import FinalProject
 importlib.reload(FinalProject)
 

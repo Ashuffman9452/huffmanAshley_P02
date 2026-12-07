@@ -140,7 +140,14 @@ try:
 except (NameError, RuntimeError):
     pass
 
-## TODO: Create a command to easily run in the maya script editor to run the tool without needing to copy/paste the module each time.
 
 group_tool_ui = RenderLayerGroupTool()
 group_tool_ui.show()
+
+'''
+Paste command into the Maya Script Editor to run the tool:
+
+import importlib
+from FinalProject import AOVGrouperTool
+importlib.reload(AOVGrouperTool)
+'''
